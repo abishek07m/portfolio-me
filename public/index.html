@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#080911"><meta name="description" content="SOMASRIABISHEK B — cinematic software developer portfolio"><title>SOMASRIABISHEK B — City of Code</title><link rel="stylesheet" href="styles.css">
+<script src="seed.js" defer></script><script src="app.js" defer></script></head>
+<body>
+<div class="launch" id="launch"><div class="launch-center"><div class="launch-logo">SA<span>.</span></div><div class="launch-title">SOMASRIABISHEK B</div><div class="launch-subtitle">CITY OF CODE</div><div class="launch-bar"><i></i></div><button id="skipIntro" type="button">Skip intro</button></div></div>
+<div class="progress-track"><div id="scrollProgress"></div></div>
+<header class="topbar">
+<a class="brand" href="#home"><span class="brand-icon">SA<span>.</span></span><span>SOMASRIABISHEK B<small>CITY OF CODE</small></span></a>
+<nav id="nav" aria-label="Main navigation"><a href="#home" class="active">Home</a><a href="#profile">Profile</a><a href="#missions">Missions</a><a href="#journey">Journey</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<div class="top-actions"><button id="motionBtn" class="icon-btn" title="Toggle effects" aria-pressed="true"><span>◉</span><span class="hide-phone">FX</span></button><button id="mapOpen" class="icon-btn" aria-label="Open city map"><span>⌖</span><span class="hide-phone">Map</span></button><button id="mobileMenu" class="icon-btn mobile-only" aria-label="Open navigation" aria-expanded="false">☰</button></div>
+</header>
+<main>
+<section id="home" class="hero">
+<div id="heroScenes" class="hero-scenes"></div><div class="hero-overlay"></div><div class="hero-fog" aria-hidden="true"></div><div class="hero-stage" id="heroActors" aria-hidden="true"></div><div class="hero-lens" aria-hidden="true"></div><div class="scene-wipe" id="sceneWipe" aria-hidden="true"></div><canvas id="particles" aria-hidden="true"></canvas><div class="hero-gridline"></div>
+<div class="hero-inner"><div class="hero-copy">
+<div class="eyebrow hero-kicker"><i class="signal"></i><span id="availability"></span></div>
+<h1 id="headline"></h1>
+<div id="heroIdentity" class="hero-identity"></div><p id="tagline"></p>
+<div class="hero-actions"><a id="missionButton" class="btn primary magnetic" href="#missions">Explore missions</a><a id="resumeLink" class="btn outline magnetic" href="assets/resume.pdf" download="SOMASRIABISHEK-B-Resume.pdf">Download CV</a></div>
+<div class="hero-tech"><span>LOCATION</span><strong id="heroLocation"></strong></div>
+</div><div class="scene-dock"><div class="scene-title"><span class="eyebrow">CURRENT DISTRICT</span><strong id="sceneName"></strong><small id="sceneSubtitle"></small></div><div class="scene-controls"><button id="scenePrev" aria-label="Previous scene">‹</button><div id="sceneDots" class="scene-dots"></div><button id="sceneNext" aria-label="Next scene">›</button></div><div class="scene-timer"><i id="sceneTimer"></i></div></div>
+<div class="hero-lower"><span>PERSONAL PORTFOLIO</span><a href="#profile" class="scroll-cue"><i></i> SCROLL TO EXPLORE</a></div>
+</div></section>
+<div class="ticker" aria-hidden="true"><div id="tickerTrack"></div></div>
+<section id="profile" class="section profile">
+<div class="section-title"><div><span class="eyebrow">PLAYER PROFILE</span><h2 id="profileHeading">THE PERSON <span>BEHIND THE CODE.</span></h2></div></div>
+<div class="profile-grid">
+<div class="portrait-panel reveal" id="profileStage"><div class="profile-halo"></div><div class="profile-gridfloor"></div><div id="profilePortrait" class="profile-portrait"></div><div class="portrait-frame"></div><div class="portrait-scan" aria-hidden="true"></div><div class="portrait-meta"><span class="eyebrow">PLAYER PROFILE</span><strong id="portraitName"></strong></div></div>
+<div class="profile-copy reveal"><div class="eyebrow"><i class="signal"></i><span id="profileRole"></span></div><h3 id="profileName"></h3><p id="bio"></p><div id="stats" class="stats"></div><div class="profile-links"><a href="#journey" class="btn outline">Career journey</a><a href="#contact" class="text-link">Get in touch</a></div></div></div>
+</section>
+<section id="missions" class="section missions"><div class="section-title"><div><span class="eyebrow">MISSION LOG</span><h2 id="missionsHeading">IDEAS INTO <span>ACTION.</span></h2></div></div>
+<div id="filters" class="filters" aria-label="Filter projects"></div><div id="projectGrid" class="project-grid"></div></section>
+<section id="journey" class="section journey"><div class="section-title"><div><span class="eyebrow">CAREER JOURNEY</span><h2 id="journeyHeading">THE ROAD <span>SO FAR.</span></h2></div></div>
+<div class="journey-grid"><div class="timeline reveal"><h3>Experience</h3><div id="experience"></div></div><div class="timeline reveal"><h3>Education</h3><div id="education"></div></div></div></section>
+<section id="skills" class="section skills"><div class="section-title"><div><span class="eyebrow">TECH INVENTORY</span><h2 id="skillsHeading">TOOLS OF <span>THE TRADE.</span></h2></div></div><div id="skillsGrid" class="skill-grid"></div><div class="cert-head"><h3>Certifications</h3><div class="line"></div></div><div id="certs" class="cert-grid"></div></section>
+<section id="contact" class="contact"><div class="contact-back"></div><div class="contact-inner reveal"><span class="eyebrow">NEXT MISSION</span><h2 id="contactHeading">LET'S BUILD<br><span>SOMETHING.</span></h2><p id="contactMessage">Available for new challenges, collaborations and entry-level developer opportunities.</p><div id="contactLinks" class="contact-links"></div><div id="contactMeta" class="contact-meta"></div></div></section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-icon">SA<span>.</span></span><span id="footerName">SOMASRIABISHEK B<small>CITY OF CODE</small></span></a><span>Original portfolio experience</span><div class="footer-actions"><a href="admin.html" class="text-link">Admin dashboard</a><a href="#home">Back to top ↑</a></div></footer>
+<dialog id="mapDialog" class="dialog" aria-label="City map"><div class="dialog-top"><div><span class="eyebrow">CITY NAVIGATION</span><h2>Explore the map</h2></div><button class="close" data-close aria-label="Close">×</button></div><div class="map-layout"><div class="city-map"><div class="map-grid"></div><div class="map-water"></div><div class="map-road r1"></div><div class="map-road r2"></div><div class="map-road r3"></div><a href="#profile" class="map-pin mp1" data-map-link>PROFILE</a><a href="#missions" class="map-pin mp2" data-map-link>MISSIONS</a><a href="#journey" class="map-pin mp3" data-map-link>JOURNEY</a><a href="#skills" class="map-pin mp4" data-map-link>SKILLS</a><a href="#contact" class="map-pin mp5" data-map-link>CONTACT</a><div class="map-caption">NEON BAY</div></div><nav class="map-list"><a href="#profile" data-map-link>Player profile</a><a href="#missions" data-map-link>Mission log</a><a href="#journey" data-map-link>Career journey</a><a href="#skills" data-map-link>Tech inventory</a><a href="#contact" data-map-link>Contact</a></nav></div></dialog>
+<dialog id="projectDialog" class="dialog detail-dialog" aria-labelledby="detailTitle"><div class="dialog-top"><div><span id="detailType" class="eyebrow"></span><h2 id="detailTitle"></h2></div><button class="close" data-close aria-label="Close">×</button></div><div id="detailArt" class="project-art"></div><p id="detailText"></p><div id="detailTags" class="tags"></div><a class="btn primary" id="detailLink" target="_blank" rel="noopener noreferrer">Visit project</a></dialog>
+<div id="gameCursor" aria-hidden="true"><i class="cursor-reticle"></i><i class="cursor-core"></i></div><div id="cursorTrail" aria-hidden="true"></div><div id="cursorBursts" aria-hidden="true"></div>
+</body></html>

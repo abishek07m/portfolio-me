@@ -1,0 +1,245 @@
+{
+  "profile": {
+    "name": "SOMASRIABISHEK B",
+    "shortName": "SOMASRIABISHEK B",
+    "role": "Software Developer | Flutter Developer",
+    "location": "Madurai, Tamil Nadu, India",
+    "headline": "SOMASRIABISHEK B",
+    "tagline": "I turn ideas into digital experiences.",
+    "bio": "Final-year Computer Science Engineering student with hands-on experience in Python, web development, database systems and Flutter. I enjoy solving problems, building responsive applications and exploring AI-assisted development. Seeking an entry-level Software Developer role to contribute to real-world projects and build scalable solutions.",
+    "email": "anjaansomasri@gmail.com",
+    "phone": "+91 6379492358",
+    "showPhone": false,
+    "linkedin": "https://www.linkedin.com/in/somasri-abishek",
+    "github": "",
+    "availability": "Open to entry-level opportunities",
+    "portrait": "assets/character-black.webp",
+    "resume": "assets/resume.pdf"
+  },
+  "theme": {
+    "accent": "#ff638b",
+    "secondary": "#5ce6de",
+    "motion": "full",
+    "sceneInterval": 10,
+    "displayFont": "bebas"
+  },
+  "scenes": [
+    {
+      "title": "Neon Boulevard",
+      "subtitle": "Ivory Suit • After Dark",
+      "image": "assets/neon-boulevard-v3.webp",
+      "character": "assets/character-white.webp"
+    },
+    {
+      "title": "Skyline District",
+      "subtitle": "Black Suit • Blue Hour",
+      "image": "assets/skyline-district-v3.webp",
+      "character": "assets/character-black.webp"
+    }
+  ],
+  "projects": [
+    {
+      "title": "StatusFlaw",
+      "type": "Mobile app",
+      "status": "In development",
+      "description": "A Flutter project for discovering, playing and saving short media, supported by FastAPI and cloud media workflows.",
+      "details": "Explore short status-appropriate content, support authorized in-app playback and saving, and reuse cloud-hosted media assets.",
+      "tags": [
+        "Flutter",
+        "Dart",
+        "FastAPI",
+        "Cloudinary"
+      ],
+      "link": "https://statusflaw24.pages.dev/",
+      "image": "",
+      "style": "media"
+    },
+    {
+      "title": "Kayal Fly",
+      "type": "AI personal assistant",
+      "status": "Portfolio project",
+      "description": "An AI assistant for tasks, reminders, emails, code debugging and webcam-based interactions.",
+      "details": "Built using HTML, CSS, JavaScript, Firebase authentication and database, n8n workflow automation and REST APIs.",
+      "tags": [
+        "JavaScript",
+        "Firebase",
+        "n8n",
+        "REST APIs"
+      ],
+      "link": "",
+      "image": "",
+      "style": "ai"
+    },
+    {
+      "title": "FolioCraft",
+      "type": "AI resume builder",
+      "status": "Portfolio project",
+      "description": "An interactive web platform for generating customizable, structured resume templates.",
+      "details": "Designed and deployed on the Lovable AI platform using AI-assisted workflows and tailored prompts to streamline full-stack UI construction and layout rendering.",
+      "tags": [
+        "Lovable AI",
+        "Prompt Engineering",
+        "Web"
+      ],
+      "link": "",
+      "image": "",
+      "style": "resume"
+    },
+    {
+      "title": "Music Streaming UI",
+      "type": "Web application",
+      "status": "Portfolio project",
+      "description": "A web-based audio streaming interface with dynamic layouts and media-control features.",
+      "details": "Created a music-streaming UI using AI-assisted development, prompt-engineered workflows and responsive frontend components.",
+      "tags": [
+        "AI-assisted development",
+        "Web UI"
+      ],
+      "link": "",
+      "image": "",
+      "style": "music"
+    },
+    {
+      "title": "City of Code",
+      "type": "Interactive portfolio",
+      "status": "This website",
+      "description": "An original cinematic developer portfolio with 3D-rendered character artwork, layered scenery, interactive effects and a content dashboard.",
+      "details": "Built with HTML, CSS, JavaScript and a lightweight Node.js server. Features independent animated character layers, custom pointer effects, interactive navigation and server-side content editing.",
+      "tags": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Node.js"
+      ],
+      "link": "",
+      "image": "",
+      "style": "city"
+    }
+  ],
+  "experience": [
+    {
+      "role": "Python Developer Intern",
+      "company": "CAPS Training Institute",
+      "date": "Jun 2026 – Jul 2026",
+      "location": "Trichy, Tamil Nadu",
+      "description": "Practiced logical problem-solving through coding exercises and programming challenges. Applied Python concepts to solve basic programming problems."
+    },
+    {
+      "role": "Full Stack Development Intern",
+      "company": "AKIMS Technologies",
+      "date": "Jul 2025 – Aug 2025",
+      "location": "Karaikudi, Tamil Nadu",
+      "description": "Developed responsive web pages using HTML, CSS and JavaScript. Integrated frontend components with MySQL databases and structured SQL queries for efficient data retrieval and manipulation."
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.E. Computer Science Engineering",
+      "school": "Sri Raaja Rajan College of Engineering and Technology",
+      "date": "2023 – 2027",
+      "location": "Karaikudi, Tamil Nadu",
+      "description": "Final-year undergraduate"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Languages & frameworks",
+      "items": [
+        "Python",
+        "Flutter",
+        "Dart",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Data Structures",
+        "Problem Solving"
+      ]
+    },
+    {
+      "category": "Databases & APIs",
+      "items": [
+        "MySQL",
+        "SQL",
+        "Firebase",
+        "FastAPI",
+        "REST APIs"
+      ]
+    },
+    {
+      "category": "Tools & technologies",
+      "items": [
+        "Git",
+        "GitHub",
+        "Linux",
+        "BeautifulSoup",
+        "Selenium",
+        "Cloudinary",
+        "Render",
+        "Cloudflare"
+      ]
+    },
+    {
+      "category": "AI & automation",
+      "items": [
+        "Prompt Engineering",
+        "n8n",
+        "Google Flow",
+        "Antigravity",
+        "Lovable AI",
+        "Bolt AI",
+        "AI Tools"
+      ]
+    },
+    {
+      "category": "Marketing",
+      "items": [
+        "Social Media Marketing",
+        "Affiliate Marketing"
+      ]
+    },
+    {
+      "category": "Languages",
+      "items": [
+        "English",
+        "Tamil"
+      ]
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Full-Stack Web Development (HTML, CSS, JS)",
+      "issuer": "",
+      "link": ""
+    },
+    {
+      "title": "AI Foundations & Generative AI Essentials",
+      "issuer": "",
+      "link": ""
+    },
+    {
+      "title": "Flutter Tutorial for Beginners",
+      "issuer": "",
+      "link": ""
+    },
+    {
+      "title": "Introduction Generative AI Studio",
+      "issuer": "",
+      "link": ""
+    }
+  ],
+  "copy": {
+    "profileTitle": "THE PERSON",
+    "profileAccent": "BEHIND THE CODE.",
+    "missionsTitle": "IDEAS INTO",
+    "missionsAccent": "ACTION.",
+    "journeyTitle": "THE ROAD",
+    "journeyAccent": "SO FAR.",
+    "skillsTitle": "TOOLS OF",
+    "skillsAccent": "THE TRADE.",
+    "contactTitle": "LET'S BUILD",
+    "contactAccent": "SOMETHING.",
+    "contactMessage": "Available for new challenges, collaborations and entry-level developer opportunities.",
+    "missionButton": "Explore missions",
+    "resumeButton": "Download CV"
+  }
+}

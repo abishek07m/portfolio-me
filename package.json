@@ -1,0 +1,19 @@
+{
+  "name": "somasriabishek-city-of-code",
+  "version": "4.0.0",
+  "description": "Cinematic portfolio with Vercel functions, Supabase Auth, database and storage",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node scripts/build.cjs",
+    "check": "node scripts/check.cjs",
+    "test": "node tests/smoke.cjs"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "2.121.0"
+  }
+}
